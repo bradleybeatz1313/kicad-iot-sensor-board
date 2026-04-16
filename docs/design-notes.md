@@ -75,3 +75,6 @@ ESP32-S3 GND pad connected to inner ground plane with 4× 0.3mm thermal relief v
 1. **SHT40 cross-sensitivity:** Self-heating from nearby ESP32 can bias humidity readings +2-3%RH. Mitigated by routing SHT40 at board edge, opposite side from MCU.
 2. **CCS811 burn-in:** Requires 48-hour continuous operation for baseline calibration. Firmware handles automatic baseline save/restore via NVS.
 3. **USB-C orientation:** Only CC1 resistor populated — does not detect cable flip. Acceptable for power-only USB (no USB data).
+
+## Rev 2.1 Change Log
+- Fixed SHT40 footprint: pad spacing corrected from 0.5mm to 0.65mm per datasheet errata
